@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Nithika 👋
 
-<!--
-**Nithika-Srinivasan/Nithika-Srinivasan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BBA student exploring Product Management, business analysis, and user-centric product development.
 
-Here are some ideas to get you started:
+I enjoy identifying problems, understanding user needs, and translating insights into practical product solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm exploring
+- Product Strategy & Roadmapping
+- User Research & Problem Validation
+- PRDs, User Stories & Acceptance Criteria
+- Business Analysis & Data-Driven Decisions
+- Agile Product Development
+
+### Featured Projects
+- SmartMicro
+- Smart Hostel Electricity Monitor
+- Retail Store Analysis | Reliance TRENDS
+
+Currently building my product management portfolio and learning by working on real-world problems.
