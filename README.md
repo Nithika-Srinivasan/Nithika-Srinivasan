@@ -15,5 +15,6 @@ I enjoy identifying problems, understanding user needs, and translating insights
 - SmartMicro
 - Smart Hostel Electricity Monitor
 - Retail Store Analysis | Reliance TRENDS
+- CampusPulse – Digital Magazine & Campus Publishing Platform
 
 Currently building my product management portfolio and learning by working on real-world problems.
